@@ -1,4 +1,10 @@
 
+# Temel ve Mesleki İngilizce (ESP) dersleri için, 
+## SAKAI Sınıf Kaynakları için Yedek Sınıf Repo'sudur. 
+---
+### Dersi veren hoca ismi, benim ismimle örtüşüyor ise, bu kaynaklar işinize daha yararlı olacaktır. Zira online derslerde bu konuları anlattım, bunları baz alıp sınavlarda sorarım.
+```E Ucar 2026-2027 Eğitim-Öğretim Dönemi girdiğim dersler baz alınmıştır.```
+
 **Temel Düzeyde(A1-A2)** *vize* ve *finale* yönelik sorumlu olduğunuz konulara yönelik konu anlatımı, örnekler ve alıştırmaların bulunduğu bir repo'dur.
 
 # 🎓 DEU Modern Diller | Online Eğitim & Mesleki İngilizce (ESP) Kaynak Havuzu
@@ -33,7 +39,7 @@ Bu repoda **vize ve final sınavlarında sorumlu olduğunuz konulara** ait Türk
 
 ## 🧭 Bölüm Bazlı Hızlı Erişim Rehberi
 
-Kendi bölümünüze veya seviyenize ait çalışma kağıtlarına ve sınav hazırlık testlerine aşağıdaki bağlantılardan doğrudan ulaşabilirsiniz:
+Kendi bölümünüze veya seviyenize ait çalışma kağıtlarına ve sınav hazırlık testlerine aşağıdaki bağlantılardan doğrudan ulaşabilirsiniz sevgili öğrenci arkadaşlarım:
 
 | Bölüm / Kategori | İçerik Kapsamı | Klasör Bağlantısı |
 | :--- | :--- | :--- |
@@ -41,7 +47,7 @@ Kendi bölümünüze veya seviyenize ait çalışma kağıtlarına ve sınav haz
 | **Mühendislik Fakülteleri** | Teknik İngilizce, edilgen yapılar, koşul cümleleri ve sınav pratikleri | [Klasöre Git](https://github.com/mr-Ucar/SAKAI_Online/tree/main/M%C3%BChendislik) |
 | **Turizm ve Otelcilik / Gastronomi** | Ön büro, restoran diyalogları, A2–B1 sektörel kelime ve testler | [Klasöre Git](https://github.com/mr-Ucar/SAKAI_Online/tree/main/Turizm-Gastronomi) |
 | **İMYO (Büro Yön., Bilgisayar Prog., Elektronik)** | Temel & Mesleki İngilizce (A0–A2) 5 Altın Kural ve karma testler | [Klasöre Git](https://github.com/mr-Ucar/SAKAI_Online/tree/main/IMYO) |
-| **A0–A1 En Temel Seviye Worksheetler** | Sıfırdan başlayanlar için sadeleştirilmiş temel gramer çalışma kağıtları | [Klasöre Git](https://github.com/mr-Ucar/SAKAI_Online/tree/main/A0-A1%20English-EnTemelSeviye%20Worksheetler) |
+| **A0–A1 En Temel Seviye Worksheetler** | Sıfırdan başlayanlar için sadeleştirilmiş temel gramer çalışma kağıtları | [Klasöre Git](https://github.com/mr-Ucar/SAKAI_Online/tree/main/A0%E2%80%93A1%20English-EnTemelSeviye%20Worksheetler) |
 | **Temel Düzey Kelime (Vocabulary)** | Bölümler için çekirdek kelime listeleri ve alıştırmalar | [Klasöre Git](https://github.com/mr-Ucar/SAKAI_Online/tree/main/Kelime-Vocabulary/Temel%20Duzey%20Kelimeler) |
 | **Görme Engelli Öğrencilerimize Özel** | Tablo ve özel sembol içermeyen ekran okuyucu uyumlu `.docx` dosyaları | [Klasöre Git](https://github.com/mr-Ucar/SAKAI_Online/tree/main/G%C3%B6rmeEngelli_%C3%B6%C4%9Frencilerimize-%C3%96zel) |
 
