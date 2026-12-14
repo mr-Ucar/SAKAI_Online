@@ -18,16 +18,46 @@ Bu repoda **vize ve final sınavlarında sorumlu olduğunuz konulara** ait Türk
 
 Kendi bölümünüze veya seviyenize ait çalışma kağıtlarına ve sınav hazırlık testlerine aşağıdaki bağlantılardan doğrudan ulaşabilirsiniz:
 
-| Bölüm / Kategori | İçerik Kapsamı | Klasör / Dosya Bağlantısı |
+# 🎓 DEU Modern Diller | Online Eğitim & Mesleki İngilizce (ESP) Kaynak Havuzu
+
+`Seviye: A0–B1 (Ağırlıklı A1–A2)` • `Platform: DEU SAKAI & GitHub` • `Erişilebilirlik: Ekran Okuyucu Uyumlu` • `Erişim: Ücretsiz`
+
+Dokuz Eylül Üniversitesi (DEÜ) **Modern Diller** kapsamında **SAKAI** üzerinden yürütülen Temel ve Mesleki İngilizce (ESP) dersleri için hazırlanmış açık erişimli çalışma materyalleri deposudur.
+
+Bu repoda **vize ve final sınavlarında sorumlu olduğunuz konulara** ait Türkçe açıklamalı konu anlatımları, sektörel örnekler, DEÜ optik sınav formatında alıştırmalar ve çözümlü cevap anahtarları yer almaktadır.
+
+> [!NOTE]
+> **Erişilebilirlik Desteği:** Görme engelli öğrencilerimiz için materyallerin büyük çoğunluğuna ekran okuyucu yazılımlarla (NVDA, JAWS, VoiceOver) tam uyumlu `.docx` ve düz metin formatlarında **`GörmeEngelli_öğrencilerimize-Özel`** klasöründe yer verilmektedir.
+
+---
+
+## 🧭 Bölüm Bazlı Hızlı Erişim Rehberi
+
+Kendi bölümünüze veya seviyenize ait çalışma kağıtlarına ve sınav hazırlık testlerine aşağıdaki bağlantılardan doğrudan ulaşabilirsiniz:
+
+| Bölüm / Kategori | İçerik Kapsamı | Klasör Bağlantısı |
 | :--- | :--- | :--- |
-| **Uluslararası Ticaret (UAT)** | Mesleki İngilizce (ESP), dış ticaret terminolojisi, A2–B1 testler | [Klasöre Git](./UluslararasıTicaret_UAT) |
-| **Mühendislik Fakülteleri** | Teknik İngilizce, edilgen yapılar, koşul cümleleri ve sınav pratikleri | [Klasöre Git](./Mühendislik) |
-| **Turizm ve Otelcilik / Gastronomi** | Ön büro, restoran diyalogları, A2–B1 sektörel kelime ve testler | [Klasöre Git](./Turizm-Gastronomi) |
-| **İMYO (Büro Yön., Bilgisayar Prog., Elektronik)** | Temel & Mesleki İngilizce (A0–A2) 5 Altın Kural ve karma testler | [Klasöre Git](./IMYO) |
-| **A0–A1 En Temel Seviye Worksheetler** | Sıfırdan başlayanlar için sadeleştirilmiş temel gramer çalışma kağıtları | [Klasöre Git](./A0-A1%20English-EnTemelSeviye%20Worksheetler) |
-| **Temel Düzey Kelime (Vocabulary)** | Bölümler için çekirdek kelime listeleri ve alıştırmalar | [Klasöre Git](./Kelime-Vocabulary/Temel%20Duzey%20Kelimeler) |
-| **Görme Engelli Öğrencilerimize Özel** | Tablo ve özel sembol içermeyen ekran okuyucu uyumlu `.docx` dosyaları | [Klasöre Git](./GörmeEngelli_öğrencilerimize-Özel) |
-| **Genel A2 Final Tekrar Testi (Ortak)** | Tüm bölümler için 20 soruluk karma final hazırlık çalışma kağıdı | [Dosyaya Git](./DEU_Genel_A2_Gramer_Tekrar_Finale_icin_20_Soru.pdf) |
+| **Uluslararası Ticaret (UAT)** | Mesleki İngilizce (ESP), dış ticaret terminolojisi, A2–B1 testler | [Klasöre Git](https://github.com/mr-Ucar/SAKAI_Online/tree/main/Uluslararas%C4%B1Ticaret_UAT) |
+| **Mühendislik Fakülteleri** | Teknik İngilizce, edilgen yapılar, koşul cümleleri ve sınav pratikleri | [Klasöre Git](https://github.com/mr-Ucar/SAKAI_Online/tree/main/M%C3%BChendislik) |
+| **Turizm ve Otelcilik / Gastronomi** | Ön büro, restoran diyalogları, A2–B1 sektörel kelime ve testler | [Klasöre Git](https://github.com/mr-Ucar/SAKAI_Online/tree/main/Turizm-Gastronomi) |
+| **İMYO (Büro Yön., Bilgisayar Prog., Elektronik)** | Temel & Mesleki İngilizce (A0–A2) 5 Altın Kural ve karma testler | [Klasöre Git](https://github.com/mr-Ucar/SAKAI_Online/tree/main/IMYO) |
+| **A0–A1 En Temel Seviye Worksheetler** | Sıfırdan başlayanlar için sadeleştirilmiş temel gramer çalışma kağıtları | [Klasöre Git](https://github.com/mr-Ucar/SAKAI_Online/tree/main/A0-A1%20English-EnTemelSeviye%20Worksheetler) |
+| **Temel Düzey Kelime (Vocabulary)** | Bölümler için çekirdek kelime listeleri ve alıştırmalar | [Klasöre Git](https://github.com/mr-Ucar/SAKAI_Online/tree/main/Kelime-Vocabulary/Temel%20Duzey%20Kelimeler) |
+| **Görme Engelli Öğrencilerimize Özel** | Tablo ve özel sembol içermeyen ekran okuyucu uyumlu `.docx` dosyaları | [Klasöre Git](https://github.com/mr-Ucar/SAKAI_Online/tree/main/G%C3%B6rmeEngelli_%C3%B6%C4%9Frencilerimize-%C3%96zel) |
+
+---
+
+## 📂 Klasör Yapısı (Repository Structure)
+
+```text
+SAKAI_Online/
+├── A0-A1 English-EnTemelSeviye Worksheetler/   # Başlangıç seviyesi sadeleştirilmiş çalışma kağıtları
+├── GörmeEngelli_öğrencilerimize-Özel/         # NVDA, JAWS ve VoiceOver uyumlu erişilebilir .docx dosyaları
+├── IMYO/                                      # Büro Yönetimi, Bilgisayar Programcılığı, Elektronik
+├── Kelime-Vocabulary/Temel Duzey Kelimeler/   # A1-A2 çekirdek kelime çalışmaları
+├── Mühendislik/                               # Mühendislik bölümleri için Teknik & Genel İngilizce
+├── Turizm-Gastronomi/                         # Turizm, Otelcilik ve Gastronomi ESP materyalleri
+└── UluslararasıTicaret_UAT/                   # Uluslararası Ticaret bölümü ESP çalışma kağıtları
 
 *(Not: En alttaki ortak PDF dosyasının linkindeki dosya uzantısı/tam adı farklıysa GitHub'daki tam dosya adıyla eşleştirebilirsiniz.)*
 
